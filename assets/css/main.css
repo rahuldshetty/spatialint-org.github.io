@@ -3296,6 +3296,27 @@ h2 em {
   }
 }
 
+/* ---------------------------------------------------------------- scroll reveals */
+
+.motion .reveal {
+  opacity: 0;
+  transform: translateY(16px);
+  transition: opacity 0.6s ease, transform 0.6s cubic-bezier(0.22, 0.61, 0.36, 1);
+}
+
+.motion .reveal.is-visible {
+  opacity: 1;
+  transform: none;
+}
+
+.motion .example-card:nth-child(2) {
+  transition-delay: 80ms;
+}
+
+.motion .example-card:nth-child(3) {
+  transition-delay: 160ms;
+}
+
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
@@ -3307,6 +3328,13 @@ h2 em {
     animation-duration: 0.01ms !important;
     animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;
+  }
+
+  /* Keep a short opacity-only reveal: no movement, no stagger. */
+  .motion .reveal {
+    transform: none !important;
+    transition: opacity 0.3s ease !important;
+    transition-delay: 0ms !important;
   }
 }
 

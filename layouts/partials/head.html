@@ -23,6 +23,13 @@
     }
   })();
 </script>
+<script>
+  (function () {
+    if ("IntersectionObserver" in window) {
+      document.documentElement.classList.add("motion");
+    }
+  })();
+</script>
 <title>{{ $title }}</title>
 <meta name="description" content="{{ $description }}">
 <link rel="canonical" href="{{ .Permalink }}">

@@ -1,6 +1,7 @@
 ---
 title: "How a run works: finding buildings in an image"
 date: 2026-11-20
+draft: true
 description: "One building-detection run, step by step: image, local model, threshold, map, and files."
 tags: ["walkthrough", "detection", "buildings"]
 cover: "/demo/cover-buildings.jpg"

@@ -1,6 +1,7 @@
 ---
 title: "Why the workspace is plain files"
 date: 2026-11-12
+draft: true
 description: Why the app keeps state in files, declares tools instead of prompting procedures, and treats the map as an output.
 tags: ["design", "architecture", "workspace"]
 cover: "/demo/cover-workspace.svg"

@@ -1,6 +1,7 @@
 ---
 title: Introducing Spatial Intelligence
 date: 2026-11-25
+draft: true
 description: A local geospatial agent that finds imagery, runs analysis, and leaves a map and files.
 tags: ["project", "geospatial", "agents"]
 cover: "/demo/cover-flood.jpg"
